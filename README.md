@@ -4,7 +4,7 @@ This repository contains all the tasks completed during my **CodSoft Data Scienc
 
 ---
 
-## ✅ Task 1 — Titanic Survival Prediction
+##  Task 1 — Titanic Survival Prediction
 - Loaded dataset  
 - Cleaned missing values  
 - Exploratory Data Analysis  
@@ -18,7 +18,7 @@ This repository contains all the tasks completed during my **CodSoft Data Scienc
 
 ---
 
-## 📌 How to Run
+##  How to Run
 1. Open the notebook in Google Colab
 2. Run all cells
 3. Results and visualizations will appear
@@ -30,6 +30,6 @@ This repository contains all the tasks completed during my **CodSoft Data Scienc
 
 ---
 
-## 👦 Intern
+##  Intern
 **Hiruthick T V**  
 CodSoft Data Science Intern - December Batch (B69)
